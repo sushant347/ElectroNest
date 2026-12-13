@@ -602,7 +602,7 @@ export default function Home({ addToCart, toggleWishlist, wishlistItems = [], to
             <CardGridSkeleton cards={8} columns="repeat(4, minmax(0, 1fr))" minHeight={280} />
           </div>
         ) : displayProds.length === 0 ? (
-          <div className="hm-ld"><p style={{ color: '#64748b' }}>No products found.</p></div>
+          <div className="hm-ld"><p style={{ color: '#64748b' }}>No products found.</p><a href="/demo.html">Browse the demo catalogue</a></div>
         ) : (
           <div className="hm-grid">
             {displayProds.map(product => {
